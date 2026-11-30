@@ -1,16 +1,25 @@
 # Donut Duel: The 1 kg High-Protein Recipe
 
 [![make.fun](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
-[![make.fun rank](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/haidildariell/donut-duel-v1/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
-[![make.fun reward](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/haidildariell/donut-duel-v1/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
+[![rank](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/haidildariell/donut-duel-v1/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
+[![reward](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/haidildariell/donut-duel-v1/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 
-A complete donut recipe for 1 kg of high-protein flour, written by a small
-deterministic Python program (`main.py`) to `/output/entry.txt`.
+A 1 kg high-protein donut recipe for the make.fun bounty: https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731
 
-The recipe fits the competition gate of 1–1000 UTF-8 characters: exact
-quantities (10 g yeast, 100 g sugar, 18 g salt, 2 eggs, 300 ml milk, 150 ml
-water, 70 g butter), timed steps (knead, 60–90 min proof, fry at 175°C for
-2–3 min per side), two toppings (chocolate glaze and sugar glaze), and three
-anti-fail tips (not greasy, fully risen, stays soft).
+## Recipe summary
 
-Bounty: https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731
+Soft, fluffy, golden donuts — 20 pieces from 1 kg high-protein flour.
+Ingredients: flour, instant yeast, sugar, salt, eggs, warm milk, warm
+water, soft butter. Method: mix, knead, proof until doubled, shape into
+rings, fry at 175°C until deep golden. Two toppings: chocolate glaze and
+sugar glaze. Three tips: keep the oil at 175°C, do not over-proof, and rest
+the dough after kneading so the donuts stay soft.
+
+## Run
+
+```
+python3 main.py
+```
+
+Writes the full recipe to `/output/entry.txt` (988 characters, within the
+1–1000 character gate).
